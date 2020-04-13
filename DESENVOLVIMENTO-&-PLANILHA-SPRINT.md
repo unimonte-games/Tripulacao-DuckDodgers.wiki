@@ -1,7 +1,7 @@
 ### SOFTWARES E SITES USADOS NO PROJETO ATÉ ENTÃO:
 Blender (Modelagem)
 Unity 2019 e 2020 (Engine & Programação)
-_site_ // Repl.it (Programação)
+Visual Studio (Programação)
 Reaper (Sonorização)
 
 ### PLANILHA SPRINT DO PROJETO: 
