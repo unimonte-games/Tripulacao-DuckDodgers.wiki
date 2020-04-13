@@ -1,0 +1,1 @@
+a ideia aqui é fazer um álbum com todas a imagens e concepts que foram utilizados ao decorrer do projeto.
