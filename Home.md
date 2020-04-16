@@ -1,4 +1,4 @@
-### **ÍNDICE DA WIKI**
+### **ÍNDICE DA DOCUMENTAÇÃO DO PROJETO**
 **1.** [Introdução ao Projeto](https://github.com/unimonte-games/Tripulacao-DuckDodgers/wiki/INTRODU%C3%87%C3%83O-DO-PROJETO)
 
 **2.** [Roteirização e Narrativa](https://github.com/unimonte-games/Tripulacao-DuckDodgers/wiki/ROTEIRIZA%C3%87%C3%83O-E-NARRATIVA)
