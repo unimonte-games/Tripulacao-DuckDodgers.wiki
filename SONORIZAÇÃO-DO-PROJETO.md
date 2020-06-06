@@ -8,3 +8,5 @@
 [Art of Silence - Dramatic / Cinematic](https://www.youtube.com/watch?v=3V-pYCGx0C4)
 
 [COLIN - Forever](https://www.youtube.com/watch?v=VJjLtbp29UM)
+
+[Nier Automata In Game Soundtrack (OST) - The Sound of the End (Quiet) [Instrumental]](https://www.youtube.com/watch?v=UioSu2j8K1c)
