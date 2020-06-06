@@ -10,3 +10,7 @@
 [COLIN - Forever](https://www.youtube.com/watch?v=VJjLtbp29UM)
 
 [Nier Automata In Game Soundtrack (OST) - The Sound of the End (Quiet) [Instrumental]](https://www.youtube.com/watch?v=UioSu2j8K1c)
+
+[Ludovico Einaudi - Una Mattina](https://www.youtube.com/watch?v=j1Ck42-_btY)
+
+[Yann Tiersen - Comptine d'un autre été (Amélie)](https://www.youtube.com/watch?v=PaXKf0JEzEA)
